@@ -1,7 +1,7 @@
 while True:
 
 
-    name = input("hey  what is your name? ")
+    name = input("hey what is your name? ")
 
     if name == "Sino":
         print("Welcome back boss")
